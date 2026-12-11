@@ -71,13 +71,17 @@ git clone https://github.com/Hammad-Ahmed-hk/RNN-IMDB-Sentiment-Analysis.git
 cd RNN-IMDB-Sentiment-Analysis
 ```
 
-### 2. Install Dependencies
+### 2. Get the Dataset (only needed for retraining)
+
+The trained model (`rnn_model.pth`) and vectorizer (`tfidf.pkl`) are included, so the app runs without the dataset. To retrain, download `IMDB Dataset.csv` from [Kaggle](https://www.kaggle.com/datasets/lakshmi25npathi/imdb-dataset-of-50k-movie-reviews) and place it in the project folder.
+
+### 3. Install Dependencies
 
 ```bash
 pip install -r requirements.txt
 ```
 
-### 3. Run the App
+### 4. Run the App
 
 > Make sure `rnn_model.pth` and `tfidf.pkl` are present in the root directory.
 
@@ -91,7 +95,7 @@ streamlit run app.py
 
 | Parameter | Value |
 |---|---|
-| **Dataset** | [IMDB 50K Movie Reviews](https://www.kaggle.com/datasets/lakshmi25npathi/imdb-dataset-of-50k-movie-reviews) (`IMDB Dataset.csv`, about 63 MB, included) |
+| **Dataset** | [IMDB 50K Movie Reviews](https://www.kaggle.com/datasets/lakshmi25npathi/imdb-dataset-of-50k-movie-reviews) (`IMDB Dataset.csv`, about 63 MB, not included: download it from Kaggle) |
 | **Training Samples** | 40,000 |
 | **Testing Samples** | 10,000 |
 | **Optimizer** | Adam (`lr = 0.001`) |
@@ -109,7 +113,7 @@ RNN-IMDB-Sentiment-Analysis/
 ├── RNN_Sentiment_Training.ipynb  # Model training notebook
 ├── rnn_model.pth                 # Trained RNN model weights
 ├── tfidf.pkl                     # Saved TF-IDF vectorizer
-└── IMDB Dataset.csv              # Raw dataset
+└── IMDB Dataset.csv              # Raw dataset (download from Kaggle; git-ignored)
 ```
 
 ---

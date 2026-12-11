@@ -19,3 +19,6 @@ secrets.toml
 .idea/
 .DS_Store
 Thumbs.db
+
+# Dataset (download from Kaggle, see README)
+IMDB Dataset.csv
